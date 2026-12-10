@@ -172,10 +172,10 @@ reported_to: "Minor Planet Center (ADES PSV, 2026-12-10, Submission ID 2026-12-1
 
 ## Evidence
 
-- **Independent-template 71-frame detection:** Initially found in a 20-frame (`0.79 hr`) split-half shift-and-stack search of 6 photometric DECam CCDs (`HDU 1–6`, ~$0.17\,\text{deg}^2$, $\beta = +0.61^\circ$), then verified across all **71 consecutive 120 s exposures (`2.89 hr`)** using a completely independent external sky template from the previous night (`2022-05-26 04:33–04:38 UTC`). Full-arc matched-filter significance reaches **`S/N = 14.40`** (`clipped S/N = 14.03`), with **`69/71` positive epochs (`97.2%`)**.
+- **Independent-template 71-frame detection:** Initially found in a 20-frame (`0.79 hr`) split-half shift-and-stack search of 6 photometric DECam CCDs (`HDU 1–6`, ~0.17 deg², β = +0.61°), then verified across all **71 consecutive 120 s exposures (`2.89 hr`)** using a completely independent external sky template from the previous night (`2022-05-26 04:33–04:38 UTC`). Full-arc matched-filter significance reaches **`S/N = 14.40`** (`clipped S/N = 14.03`), with **`69/71` positive epochs (`97.2%`)**.
 - **Blind recovery in 51 unseen exposures:** The initial discovery used only frames `40–59` (`01:05–01:52 UTC`). Extending backward to frames `0–39` (`23:26–01:02 UTC`) and forward to frames `60–70` (`01:54–02:19 UTC`) blindly recovered the object in **all 7/7 independent 10-frame sub-stacks** (`S/N = 3.34, 4.43, 5.67, 4.75, 4.69, 6.86, 9.01`) along a straight `9.28"` (`35.3 px`) track with **`0.199"` empirical astrometric RMS**.
 - **Different-night blank-sky null check:** At the exact `2022-05-27` sky position (`RA = 214.868638°, Dec = -12.445213°`), the `2022-05-26` coadd shows pure blank sky (**`S/N = -0.93σ`**), ruling out any stationary background star or galaxy.
-- **Control and detector-drift checks:** A $180^\circ$-rotated prograde null-velocity control search across all 6 CCDs yielded 1 raw-motion survivor (`HDU 3 / null_0008`), which visual inspection immediately identified as a bright-star halo residual. Telescope pointing drift on `2022-05-27` was `(-6.5, +38.4) pix/hr` (`10.2"/hr`, opposite sign in `vy` to `KBO0001`'s `(-3.56, -11.69) pix/hr`), ruling out fixed detector defects.
+- **Control and detector-drift checks:** A 180°-rotated prograde null-velocity control search across all 6 CCDs yielded 1 raw-motion survivor (`HDU 3 / null_0008`), which visual inspection immediately identified as a bright-star halo residual. Telescope pointing drift on `2022-05-27` was `(-6.5, +38.4) pix/hr` (`10.2"/hr`, opposite sign in `vy` to `KBO0001`'s `(-3.56, -11.69) pix/hr`), ruling out fixed detector defects.
 
 ## Measured
 
@@ -187,8 +187,8 @@ reported_to: "Minor Planet Center (ADES PSV, 2026-12-10, Submission ID 2026-12-1
 
 ## Inferred
 
-- **Heliocentric distance:** `~36–39 AU`, inferred from the sky-plane retrograde rate (`3.213"/hr`) at `29°` past opposition ($\cos 29^\circ = 0.875$) assuming a near-circular ecliptic orbit (inner Classical Kuiper Belt or 3:2 Plutino region).
-- **Diameter:** `~25–45 km`, assuming `VR = 25.92` at `37.5 AU` ($H_{VR} \approx 10.1$) and typical KBO geometric albedos of `4%–12%`.
+- **Heliocentric distance:** `~36–39 AU`, inferred from the sky-plane retrograde rate (`3.213"/hr`) at `29°` past opposition (cos 29° = 0.875) assuming a near-circular ecliptic orbit (inner Classical Kuiper Belt or 3:2 Plutino region).
+- **Diameter:** `~25–45 km`, assuming `VR = 25.92` at `37.5 AU` (H_VR ≈ 10.1) and typical KBO geometric albedos of `4%–12%`.
 
 ## Confidence
 
@@ -201,7 +201,7 @@ High confidence (judgment call supported by `S/N = 14.40`, `69/71` positive epoc
 
 ## Open questions
 
-- **Multi-night / multi-opposition link:** Repeat visits on `2022-05-26` (3 dark frames) and `2022-05-27` (4 frames) were too shallow (`~3σ` expected) for an independent $>5\sigma$ second-night recovery. Linking `KBO0001` in deeper archival DEEP (`2021`/`2023`) or Rubin LSST observations is required to fit a full barycentric orbit and submit to the MPC.
+- **Multi-night / multi-opposition link:** Repeat visits on `2022-05-26` (3 dark frames) and `2022-05-27` (4 frames) were too shallow (`~3σ` expected) for an independent `>5σ` second-night recovery. Linking `KBO0001` in deeper archival DEEP (`2021`/`2023`) or Rubin LSST observations is required to fit a full barycentric orbit and submit to the MPC.
 - **IMCCE SkyBoT check:** SkyBoT returned HTTP 403 from the analysis host IP; novelty clearance relies on JPL `sb_ident.api` (`V <= 28`, verified against known TNO `2015 GT50` in the same field) plus our community exclusion registry.
 
 ## Reproduce
