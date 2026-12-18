@@ -1,15 +1,16 @@
 ---
 id: tess-gaia-dr4-highlat-galactic-tno-survey
 name: TESS + Gaia DR4 High-Latitude and Galactic-Plane TNO Survey
-batch_count: 665
-short_description: No new TNOs in 131.2 deg² single-sector + 16.1 deg² two-sector
+batch_count: 810
+short_description: No new TNOs in 131.2 deg² single-sector + 28.4 deg² two-sector
   TESS + Gaia DR4 blind sweeps
 claim: A blind shift-and-stack search of 476 single-sector TESS FFI tiles (131.20
-  deg²) and 189 two-sector WCS-reprojected tiles (16.08 deg² interior) using Gaia
+  deg²) and 334 two-sector WCS-reprojected tiles (28.42 deg² interior) using Gaia
   DR4 star subtraction yields zero confirmed trans-Neptunian object discoveries after
   vetting all 42 single-sector threshold crossings, while achieving 97.0% (96/99)
-  single-track recovery at T=20.0 and 76.8% (76/99) at T=20.5 in the 57.2-day S106+S107
-  South Galactic Pole sweep.
+  single-track recovery at T=20.0 and 76.8% (76/99) at T=20.5 in the S106+S107 South
+  Galactic Pole core and 92.0% (46/50) at T=20.0 across 250 randomized off-grid (x,
+  y, d, v) injections.
 claim_type: null-result
 kind: solar-system-survey-null-result
 moving: false
@@ -40,8 +41,8 @@ summary_rows:
   value: 476/484 tiles (131.20 deg²)
   dim: 330 high-lat (90.96 deg²) + 146 Galactic-plane (40.24 deg²)
 - label: 2-sector deep coverage
-  value: 189/222 tiles (16.08 deg²)
-  dim: 175 high-lat (S49+S50, S76+S77, S106+S107) + 14 midplane (S44+S45)
+  value: 334/390 tiles (28.42 deg²)
+  dim: 320 high-lat (27.23 deg²) + 14 midplane (S44+S45, 1.19 deg²)
 - label: S106+S107 SGP (0.1 pix/d)
   value: 99/114 tiles (8.42 deg²)
   dim: 57.2 d; Null med/max 1.54/2.88; 97.0% at T=20.0, 76.8% at T=20.5
@@ -51,8 +52,11 @@ summary_rows:
 - label: Live benchmarks
   value: Makemake 35.74, Eris 31.22
   dim: 0/34 null exceedances (FPR <= 0.084); 2026 ED138 SNR +0.84 (< 0.98)
+- label: Randomized (x,y,d,v) 250 trials
+  value: 92.0% at T=20.0, 36.0% at T=20.5
+  dim: 100% at T=19.0-19.5 (50/50); 100% at T=20.0 in clean-null S106+S107
 viewer_data:
-  export_pill: No new TNOs in 665 TESS+DR4 tiles
+  export_pill: No new TNOs in 810 TESS+DR4 tiles
   plot:
     mode: scatter
     title: 2-Sector High-Latitude Injection SNR vs. Inverted-Reflex Null Ceiling
@@ -620,7 +624,7 @@ reproduce:
   files:
   - path: findings/code/tess-gaia-dr4-highlat-galactic-tno-survey/survey_runs_summary.json
     label: Run-by-run single-sector and 2-sector survey summary
-  repo: https://github.com/thedavidwilson/tess-gaia-dr4-tno/tree/abc97de
+  repo: https://github.com/thedavidwilson/tess-gaia-dr4-tno/tree/23916b8
   data_inputs: NASA MAST TESS FFIs (Tesscut) + ESA Gaia DR4 (gaiadr4.gaia_source,
     gaiadr4.vari_summary) + JPL Horizons (500@0, 500@-95)
 credit:
