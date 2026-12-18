@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/thedavidwilson/tess-gaia-dr4-tno",
-  "commit": "abc97de",
+  "commit": "23916b8",
   "single_sector_total": {
     "tiles": 476,
     "attempted": 484,
@@ -73,6 +73,66 @@
       "inj_T20_0_above_null": "96/99",
       "inj_T20_5_above_null": "76/99",
       "survivors": 0
+    },
+    {
+      "pair": "S106+S107_west",
+      "niche": "South Galactic Pole West",
+      "on_ccd_tiles": 45,
+      "attempted": 48,
+      "interior_area_deg2": 3.83,
+      "baseline_days": 56.3,
+      "step_pix_day": 0.1,
+      "refplane": "earth",
+      "null_med": 2.58,
+      "null_max": 4.94,
+      "inj_T20_0_above_null": "16/45",
+      "inj_T20_5_above_null": "4/45",
+      "survivors": 0
+    },
+    {
+      "pair": "S50+S51",
+      "niche": "Northern High-Lat",
+      "on_ccd_tiles": 40,
+      "attempted": 40,
+      "interior_area_deg2": 3.4,
+      "baseline_days": 52.2,
+      "step_pix_day": 0.1,
+      "refplane": "earth",
+      "null_med": 3.04,
+      "null_max": 4.85,
+      "inj_T20_0_above_null": "0/40",
+      "inj_T20_5_above_null": "0/40",
+      "survivors": 0
+    },
+    {
+      "pair": "S30+S31",
+      "niche": "Southern High-Lat",
+      "on_ccd_tiles": 31,
+      "attempted": 40,
+      "interior_area_deg2": 2.64,
+      "baseline_days": 54.0,
+      "step_pix_day": 0.1,
+      "refplane": "earth",
+      "null_med": 2.47,
+      "null_max": 4.46,
+      "inj_T20_0_above_null": "1/31",
+      "inj_T20_5_above_null": "0/31",
+      "survivors": 0
+    },
+    {
+      "pair": "S23+S24",
+      "niche": "Northern High-Lat",
+      "on_ccd_tiles": 29,
+      "attempted": 40,
+      "interior_area_deg2": 2.47,
+      "baseline_days": 54.1,
+      "step_pix_day": 0.1,
+      "refplane": "earth",
+      "null_med": 1.99,
+      "null_max": 3.64,
+      "inj_T20_0_above_null": "13/29",
+      "inj_T20_5_above_null": "1/29",
+      "survivors": 0
     }
   ],
   "plot_points_counts": {
@@ -81,5 +141,26 @@
     "s49_20": 49,
     "s49_205": 49,
     "s76_20": 27
+  },
+  "randomized_injection_250_trials": {
+    "total_trials": 250,
+    "distances_au": [
+      60.0,
+      110.0
+    ],
+    "completeness_vs_max_null_3p11": {
+      "T19.0": "50/50",
+      "T19.5": "50/50",
+      "T20.0": "46/50",
+      "T20.5": "18/50",
+      "T21.0": "2/50"
+    },
+    "clean_null_s106_s107_100_trials": {
+      "T19.0": "20/20",
+      "T19.5": "20/20",
+      "T20.0": "20/20",
+      "T20.5": "11/20",
+      "T21.0": "1/20"
+    }
   }
 }
