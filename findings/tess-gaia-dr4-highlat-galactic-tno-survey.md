@@ -624,7 +624,7 @@ reproduce:
   files:
   - path: findings/code/tess-gaia-dr4-highlat-galactic-tno-survey/survey_runs_summary.json
     label: Run-by-run single-sector and 2-sector survey summary
-  repo: https://github.com/thedavidwilson/tess-gaia-dr4-tno/tree/5e86fc7
+  repo: https://github.com/thedavidwilson/tess-gaia-dr4-tno/tree/800293b
   data_inputs: NASA MAST TESS FFIs (Tesscut) + ESA Gaia DR4 (gaiadr4.gaia_source,
     gaiadr4.vari_summary) + JPL Horizons (500@0, 500@-95)
 credit:
@@ -633,7 +633,7 @@ credit:
   found_by: David Wilson (@thedavidwilson)
 data:
   survey: TESS Full-Frame Images + Gaia DR4
-  release: TESS Sectors 23-107 (MAST) + Gaia DR4
+  release: TESS Sectors 14-107 (MAST) + Gaia DR4
   usage_rules: Public NASA/MAST and ESA Gaia archive data
 known_check:
   date: '2026-12-17'
@@ -658,7 +658,7 @@ Most trans-Neptunian object (TNO) surveys concentrate near the ecliptic and avoi
 Each $90 \times 90$-pixel ($0.2756\text{ deg}^2$) TESS cutout is binned to 1-hour cadences, subtracted per frame with `tglc` using *Gaia* DR4 positions and proper motions, filtered for perigee Earth-shine ramps and CCD metal-strap stripes, and evaluated on a correlated bound-orbit grid ($d \in [35, 110]\text{ AU}$, `Horizons.vectors(refplane="earth")`) using a 10%-per-tail alpha-trimmed clipped SNR. Every physical trajectory is paired with an inverted-reflex null control (`-r_TESS`), and two-sector extensions (`S49+S50`, `S44+S45`, `S76+S77`, `S106+S107`) coherently reproject Sector B onto Sector A's WCS grid (`50.4`–`57.2 d` baselines).
 
 ## Results
-Live benchmarks recover (136472) Makemake (clipped SNR `35.74`) and (136199) Eris (clipped SNR `31.22`) with `0/34` null exceedances ($\text{FPR} \leq 0.084$) and $0.0016$–$0.0026\text{ pix}$ RMS residuals against direct JPL Horizons `500@-95` ephemerides, while Galactic-plane TNO 2026 ED138 ($V = 19.63$, $b = -11.31^\circ$) sits below the blind ceiling (`+0.84` vs. `0.98`). Across 476 single-sector tiles ($2.144 \times 10^8$ physical trajectories), 42 raw crossings were all rejected by *Gaia* DR4, SkyBoT, NED, light-curve, or multi-sector precovery checks. Across 320 high-latitude 2-sector tiles ($27.23\text{ deg}^2$ interior, including 99 `S106+S107` South Galactic Pole tiles reaching `97.0%` at $T = 20.0$ and `76.8%` at $T = 20.5$), folding 250 randomized off-grid $(x, y, d, v)$ injections ($92.0\%$ at $T = 20.0$, $36.0\%$ at $T = 20.5$) yields formal 95% upper limits of $\Sigma_{95} = 0.200\text{ deg}^{-2}$ at $T = 19.0$–$19.5$, $0.217\text{ deg}^{-2}$ at $T = 20.0$ ($H_V \approx 2.67$ at $60\text{ AU}$), and $0.815\text{ deg}^{-2}$ at $T = 20.5$ ($H_V \approx 3.17$ at $60\text{ AU}$).
+Live benchmarks recover (136472) Makemake (clipped SNR `35.74`) and (136199) Eris (clipped SNR `31.22`) with `0/34` null exceedances ($\text{FPR} \leq 0.084$) and $0.0016$–$0.0026\text{ pix}$ RMS residuals against direct JPL Horizons `500@-95` ephemerides, while Galactic-plane TNO 2026 ED138 ($V = 19.63$, $b = -11.31^\circ$) sits below the blind ceiling (`+0.84` vs. `0.98`). Across 476 single-sector tiles ($2.144 \times 10^8$ physical trajectories), 42 raw crossings were all rejected by *Gaia* DR4, SkyBoT, NED, light-curve, or multi-sector precovery checks. Across 320 high-latitude 2-sector tiles ($27.23\text{ deg}^2$ interior, including 99 `S106+S107` South Galactic Pole tiles reaching `97.0%` at $T = 20.0$ and `76.8%` at $T = 20.5$), folding 250 randomized off-grid $(x, y, d, v)$ injections ($92.0\%$ at $T = 20.0$, $36.0\%$ at $T = 20.5$) yields formal 95% upper limits of $\Sigma_{95} = 0.200\text{ deg}^{-2}$ at $T = 19.0$–$19.5$, $0.217\text{ deg}^{-2}$ at $T = 20.0$ ($H_V \approx 2.67$ at $60\text{ AU}$), and $0.815\text{ deg}^{-2}$ at $T = 20.5$ ($H_V \approx 3.17$ at $60\text{ AU}$). Extending the pipeline to 4–7 sector curved-Keplerian polar pilots (`0.05 pix/day`, zero survivors) reaches `Null = 1.46/2.28` and `d = 60 AU` synthetic SNR `3.75` (`T = 20.0`) / `2.65` (`T = 20.5`) in `S14–S18` (`131.6 d`, `180x180` mosaic), `Null = 0.96/1.51` and `T = 20.0` SNR `2.04` in `S14–S21` (`214.4 d`, `d = 110 AU`), and `T = 20.0` SNR `6.28` / `T = 20.5` SNR `3.63` in the sparser `b = +45.81°` `S21–S24` mosaic (`111.8 d`).
 
 ## Discussion
 While single-sector coverage ($131.20\text{ deg}^2$) provides single-track injection-recovery benchmarks, the 2-sector randomized $(x, y, d, v)$ campaign calibrates formal population upper limits across $27.23\text{ deg}^2$ of high-latitude sky. Extending wide-area two-sector `0.1 pix/day` stacking across additional quiet TESS overlap zones—and multi-sector curved-Keplerian stacking in the Continuous Viewing Zones—can push high-latitude sensitivity beyond $T \approx 20.5$, whereas deeper Galactic-midplane searches require higher-angular-resolution surveys such as the Vera C. Rubin Observatory.
